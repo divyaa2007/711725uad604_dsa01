@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T16:36:00Z",
+  "generated_at": "2026-12-16T16:36:53Z",
   "installation_id": "12780f9a-d143-4710-bd1b-9080900368b4",
   "integrity_flags": [],
-  "log_head_hash": "241d0bf551d1a1368bd9b53ca2bfe05c6df2278743f06c98546a571f339c94af",
-  "log_head_seq": 120,
-  "previous_commit": "0b09e782e7c5c228f6103316f65e281dbce38393",
-  "previous_snapshot_hash": "e2d62f97f226c655e3f8d18a3896ceecf3800b106a679b23a8b5a87a6816594c",
+  "log_head_hash": "087da7d4b186d6ec8c343b58bec73bcfb2d23199a5fd8031a995e713a365662c",
+  "log_head_seq": 122,
+  "previous_commit": "808a71cba578972f1a3096a05f6fd3ac09fb53aa",
+  "previous_snapshot_hash": "9def38c0c52b6c1f3f3fa6fb7e33c4a4cdcae4a8fdb89ec02776979ca1bafc2f",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "94cffe00-1d8b-459b-88fb-83f0483f740d",
+  "snapshot_id": "ec4bec09-d1d9-4fea-b84c-cfa174743823",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -35,6 +35,10 @@
       {
         "earned_at": "2026-12-16T15:30:56Z",
         "id": "independent_thinker"
+      },
+      {
+        "earned_at": "2026-12-16T16:36:50Z",
+        "id": "course_complete"
       }
     ],
     "modules": [
@@ -700,9 +704,12 @@
           },
           {
             "activity_id": "m6-two-sum",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-valid-anagram",
@@ -741,7 +748,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 7,
+        "activities_passed": 8,
         "activities_total": 17,
         "best_assessment": {
           "max": 9500,
@@ -750,7 +757,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 418
+    "xp_total": 438
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -776,6 +783,7 @@
     "work/m5-recursion-trees-grids/m5-max-depth.py",
     "work/m5-recursion-trees-grids/m5-power-of-two.py",
     "work/m6-revision-lab/m6-search-insert.py",
+    "work/m6-revision-lab/m6-two-sum.py",
     "work/m6-revision-lab/m6-valid-anagram.py"
   ]
 }
